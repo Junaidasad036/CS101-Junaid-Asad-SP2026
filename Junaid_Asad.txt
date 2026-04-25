@@ -13,3 +13,5 @@ that programming empowers me to build my own ideas — from apps to websites —
 without depending on others. Most importantly, it trains my mind to break down
 big challenges into smaller, manageable steps, which is a skill useful in every
 area of life.
+I am excited to learn Python and apply it in real-world projects.
+Programming will help me succeed in my Electrical Engineering career.
